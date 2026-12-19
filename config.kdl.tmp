@@ -1,0 +1,6 @@
+// ~/.config/zellij/config.kdl
+default_layout "pills"
+pane_frames false
+default_shell "zsh"
+session_name "sohaib"
+attach_to_session true

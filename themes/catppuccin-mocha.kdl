@@ -1,0 +1,122 @@
+// Catppuccin Mocha theme for Zellij
+// Catppuccin palette: https://github.com/catppuccin/catppuccin
+themes {
+    catppuccin-mocha {
+        text_unselected {
+            base "#cdd6f4"
+            background "#1e1e2e"
+            emphasis_0 "#f38ba8"
+            emphasis_1 "#a6e3a1"
+            emphasis_2 "#89b4fa"
+            emphasis_3 "#cba6f7"
+        }
+        text_selected {
+            base "#1e1e2e"
+            background "#cba6f7"
+            emphasis_0 "#f38ba8"
+            emphasis_1 "#a6e3a1"
+            emphasis_2 "#89b4fa"
+            emphasis_3 "#f5c2e7"
+        }
+        ribbon_selected {
+            base "#1e1e2e"
+            background "#cba6f7"
+            emphasis_0 "#f9e2af"
+            emphasis_1 "#f38ba8"
+            emphasis_2 "#f5c2e7"
+            emphasis_3 "#a6e3a1"
+        }
+        ribbon_unselected {
+            base "#cdd6f4"
+            background "#313244"
+            emphasis_0 "#f9e2af"
+            emphasis_1 "#f38ba8"
+            emphasis_2 "#f5c2e7"
+            emphasis_3 "#a6e3a1"
+        }
+        table_title {
+            base "#a6e3a1"
+            background "#11111b"
+            emphasis_0 "#f38ba8"
+            emphasis_1 "#a6e3a1"
+            emphasis_2 "#89b4fa"
+            emphasis_3 "#cba6f7"
+        }
+        table_cell_selected {
+            base "#cdd6f4"
+            background "#45475a"
+            emphasis_0 "#f38ba8"
+            emphasis_1 "#a6e3a1"
+            emphasis_2 "#89b4fa"
+            emphasis_3 "#cba6f7"
+        }
+        table_cell_unselected {
+            base "#a6adc8"
+            background "#1e1e2e"
+            emphasis_0 "#f38ba8"
+            emphasis_1 "#a6e3a1"
+            emphasis_2 "#89b4fa"
+            emphasis_3 "#cba6f7"
+        }
+        list_selected {
+            base "#cdd6f4"
+            background "#45475a"
+            emphasis_0 "#f38ba8"
+            emphasis_1 "#a6e3a1"
+            emphasis_2 "#89b4fa"
+            emphasis_3 "#cba6f7"
+        }
+        list_unselected {
+            base "#a6adc8"
+            background "#1e1e2e"
+            emphasis_0 "#f38ba8"
+            emphasis_1 "#a6e3a1"
+            emphasis_2 "#89b4fa"
+            emphasis_3 "#cba6f7"
+        }
+        frame_selected {
+            base "#cba6f7"
+            background "#1e1e2e"
+            emphasis_0 "#f38ba8"
+            emphasis_1 "#a6e3a1"
+            emphasis_2 "#89b4fa"
+            emphasis_3 "#cba6f7"
+        }
+        frame_highlight {
+            base "#f9e2af"
+            background "#1e1e2e"
+            emphasis_0 "#f38ba8"
+            emphasis_1 "#a6e3a1"
+            emphasis_2 "#89b4fa"
+            emphasis_3 "#cba6f7"
+        }
+        exit_code_success {
+            base "#a6e3a1"
+            background "#11111b"
+            emphasis_0 "#94e2d5"
+            emphasis_1 "#1e1e2e"
+            emphasis_2 "#89b4fa"
+            emphasis_3 "#cdd6f4"
+        }
+        exit_code_error {
+            base "#f38ba8"
+            background "#11111b"
+            emphasis_0 "#fab387"
+            emphasis_1 "#11111b"
+            emphasis_2 "#11111b"
+            emphasis_3 "#11111b"
+        }
+        multiplayer_user_colors {
+            player_1 "#cba6f7"
+            player_2 "#89b4fa"
+            player_3 "#f38ba8"
+            player_4 "#f9e2af"
+            player_5 "#a6e3a1"
+            player_6 "#94e2d5"
+            player_7 "#f5c2e7"
+            player_8 "#fab387"
+            player_9 "#74c7ec"
+            player_10 "#b4befe"
+        }
+    }
+}
